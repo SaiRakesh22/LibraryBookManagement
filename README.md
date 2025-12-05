@@ -1,7 +1,7 @@
 # LibraryBookManagement
 
 Library Management System Walkthrough
-I have generated a complete Library Management System with a Spring Boot backend and React frontend.
+I have created a complete Library Management System with a Spring Boot backend and React frontend.
 
 Backend Structure
 The backend is located in the root directory.
